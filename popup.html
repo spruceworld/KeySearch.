@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SnapKey</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <main class="card">
+    <div class="watermark" aria-hidden="true">AARIT PODDAR</div>
+
+    <div class="content">
+      <header class="brand">
+        <img src="icons/icon48.png" alt="SnapKey icon" class="logo" />
+        <div class="titles">
+          <h1>SnapKey</h1>
+          <p class="tagline">Instant Search for Google</p>
+        </div>
+        <span class="status" id="statusBadge" title="Active on all allowed web pages">LIVE</span>
+      </header>
+
+      <section class="hero">
+        <div class="flow">
+          <span class="pill">Select text</span>
+          <span class="arrow">&#8594;</span>
+          <button type="button" class="keycap" id="keyBtn" title="Click to change trigger key">G</button>
+          <span class="arrow">&#8594;</span>
+          <span class="pill pill-accent">Google tab</span>
+        </div>
+
+        <p class="hint" id="hintText">
+          Click the key above to set any button you want.
+        </p>
+
+        <div class="actions">
+          <button type="button" class="link-btn" id="resetBtn">Reset to G</button>
+        </div>
+      </section>
+
+      <ul class="specs">
+        <li><span class="dot"></span>Works on Gemini, ChatGPT, Google &amp; all sites</li>
+        <li><span class="dot"></span>Supports any key or combo (e.g. <code>G</code>, <code>S</code>, <code>F2</code>, <code>Alt+S</code>)</li>
+        <li><span class="dot"></span>Zero analytics, zero tracking, instant sync</li>
+      </ul>
+
+      <footer class="foot">
+        <span class="credit">by <span class="author">Aarit Poddar</span></span>
+        <span class="ver">v1.2.1</span>
+      </footer>
+    </div>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
